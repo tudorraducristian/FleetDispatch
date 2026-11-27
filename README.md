@@ -4,6 +4,11 @@ Proiectul de Rețele de Calculatoare: o flotă de mașini simulate care raportea
 prin MQTT la un dispecerat cu hartă live. Designul:
 `AIS-OS\docs\superpowers\specs\2026-10-08-flota-rc-design.md`.
 
+![Harta live: Mașina 3 trece printr-un tunel de 15 s, devine Offline, apoi revine Online cu 19 mesaje recuperate din buffer și 0 pierdute](docs/media/demo.gif)
+
+*Mașina 3 printr-un tunel de 15 s, trimis prin portul de ordine al proxy-ului: devine
+Offline, apoi revine cu 19 mesaje recuperate din buffer și 0 pierdute. Viteză 2×.*
+
 ## Prima pornire, o singură dată
 
 1. **MySQL 8.4,** cu serviciul `MySQL84` pornit (`services.msc`). Versiunea:
