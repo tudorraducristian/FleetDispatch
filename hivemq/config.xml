@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <!--
-    HiveMQ CE pentru flota-rc: rezerva lui Mosquitto (README, „Dacă Mosquitto nu pornește”).
+    HiveMQ CE pentru flota-rc: rezerva lui Mosquitto (docs/README.ro.md, „Dacă Mosquitto nu pornește”).
     Se copiază peste conf\config.xml din folderul HiveMQ CE. Face ce face și mosquitto\mosquitto.conf:
     ascultă doar pe laptop, fără parolă, iar sesiunile persistente stau în memorie cât rulează broker-ul.
     Statisticile anonime de folosire, pornite implicit, sînt oprite.

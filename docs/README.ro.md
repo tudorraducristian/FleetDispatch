@@ -1,10 +1,13 @@
-# flota-rc
+# flota-rc, ghidul în română
 
 Proiectul de Rețele de Calculatoare: o flotă de mașini simulate care raportează
 prin MQTT la un dispecerat cu hartă live. Designul:
 `AIS-OS\docs\superpowers\specs\2026-10-08-flota-rc-design.md`.
 
-![Harta live: Mașina 3 trece printr-un tunel de 15 s, devine Offline, apoi revine Online cu 19 mesaje recuperate din buffer și 0 pierdute](docs/media/demo.gif)
+Ghidul scris pentru curs. Pagina proiectului, în engleză, e `README.md` din
+rădăcină. Comenzile și căile de aici pornesc tot din rădăcina proiectului.
+
+![Harta live: Mașina 3 trece printr-un tunel de 15 s, devine Offline, apoi revine Online cu 19 mesaje recuperate din buffer și 0 pierdute](media/demo.gif)
 
 *Mașina 3 printr-un tunel de 15 s, trimis prin portul de ordine al proxy-ului: devine
 Offline, apoi revine cu 19 mesaje recuperate din buffer și 0 pierdute. Viteză 2×.*
@@ -39,7 +42,7 @@ Offline, apoi revine cu 19 mesaje recuperate din buffer și 0 pierdute. Viteză 
 
 ## Cum pornești
 
-Fiecare pas e într-un terminal separat, din folderul ăsta.
+Fiecare pas e într-un terminal separat, din rădăcina proiectului.
 
 1. **A, broker-ul:**
 

@@ -6,7 +6,7 @@ scrie ce se poate verifica din ce fază.
 ## Pregătirea
 
 1. Serviciul MySQL pornit.
-2. Terminalele din `README.md`, în ordine: A (Mosquitto), P (proxy), S
+2. Terminalele din `docs\README.ro.md`, în ordine: A (Mosquitto), P (proxy), S
    (serverul), W (UI-ul), C (simulatorul). UI-ul deschis pe
    http://127.0.0.1:5173.
 3. O, pentru ordine:
@@ -151,7 +151,7 @@ Se completează în faza 4 (riscul R6) și se folosesc în scenariul prezentări
 | `GAURA masina-5 N`: cea mai lungă gaură fără pierderi | 6 secunde (0 · 0 · 0); la 7, câte 7 pierdute de fiecare dată | 6 secunde; la 7, o pierdere din 3 încercări |
 
 În paranteză sînt cele trei încercări; în tabel e valoarea din mijloc. Cifrele
-pentru prezentare sînt cele cu Mosquitto, broker-ul din `README.md`.
+pentru prezentare sînt cele cu Mosquitto, broker-ul din `docs\README.ro.md`.
 
 Mosquitto le-a măsurat Claude pe laptopul lui Tudor, cu un script care citește
 starea din REST la 100 ms, după pașii 3–5 din planul fazei 4. HiveMQ CE l-a

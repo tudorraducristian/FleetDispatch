@@ -18,12 +18,12 @@ telefon, din pagina Rețea, iar sala vede efectul pe laptop (redesign §10).
 - Contul `dispecer1` există: dacă nu, îl faci ca `admin`, din Conturi, cu rolul
   Dispecer.
 - Hotspot-ul telefonului încercat pe laptop. Harta are nevoie de internet (R3).
-- Telefonul încercat pe adresa laptopului, după „De pe telefon” din `README.md`.
+- Telefonul încercat pe adresa laptopului, după „De pe telefon” din `docs\README.ro.md`.
 
 ## Cu 15 minute înainte
 
 1. Laptopul pe hotspot-ul telefonului.
-2. Serviciul MySQL pornit, apoi terminalele A, P, S, W, C și O, după `README.md`.
+2. Serviciul MySQL pornit, apoi terminalele A, P, S, W, C și O, după `docs\README.ro.md`.
    W pornește cu `npm run telefon`, nu cu `npm run dev`.
 3. Curățenie, în D:
 
@@ -145,10 +145,10 @@ lui, ce n-am făcut, concluziile. Slide-ul 10 rămâne pe ecran la întrebări.
 |---|---|
 | Harta e goală, fără străzi | Hotspot-ul. Fără el, mașinile și traseele se văd pe fond gol (R3) |
 | „Proxy indisponibil” pe Rețea | P nu rulează: îl pornești; mașinile revin în cel mult 30 de secunde |
-| Telefonul nu deschide adresa laptopului | W e pornit cu `npm run dev` în loc de `npm run telefon`, sau rețeaua hotspot-ului e „Publică” în Windows: „De pe telefon” din `README.md`. Între timp, comenzile din O |
+| Telefonul nu deschide adresa laptopului | W e pornit cu `npm run dev` în loc de `npm run telefon`, sau rețeaua hotspot-ului e „Publică” în Windows: „De pe telefon” din `docs\README.ro.md`. Între timp, comenzile din O |
 | O mașină rămâne gri după tunel peste 40 de secunde | În C, ultimele rânduri ale mașinii; dacă C a căzut, îl pornești |
 | „FĂRĂ LEGĂTURĂ” în bara de sus | S nu rulează: îl pornești; UI-ul se reconectează singur |
-| În S, „Deconectat de la Mosquitto”, iar toate mașinile sînt gri | A nu rulează: îl pornești; dacă Mosquitto nu pornește, HiveMQ CE, după `README.md`. Serverul revine în cel mult 10 secunde, mașinile în cel mult 30 |
+| În S, „Deconectat de la Mosquitto”, iar toate mașinile sînt gri | A nu rulează: îl pornești; dacă Mosquitto nu pornește, HiveMQ CE, după `docs\README.ro.md`. Serverul revine în cel mult 10 secunde, mașinile în cel mult 30 |
 
 ## Întrebări probabile
 
