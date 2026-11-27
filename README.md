@@ -120,7 +120,7 @@ University of Cluj-Napoca, with Claude Code (Anthropic) as a coding partner.
 - **Tudor-Cristian Radu** ([tudorraducristian](https://github.com/tudorraducristian)): the
   simulator, the server with MySQL and the map, the network proxy, login, accounts and
   settings, the UI redesign, the paper, the slides and the user manual.
-- **[TeucaRazvan](https://github.com/TeucaRazvan):** the car's buffer and reconnection, the
+- **Teuca Razvan** ([TeucaRazvan](https://github.com/TeucaRazvan)): the car's buffer and reconnection, the
   dispatcher's commands, the alarms, the live statistics and the route history in the UI.
 
 ## Built with
